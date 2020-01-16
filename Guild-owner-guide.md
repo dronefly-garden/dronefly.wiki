@@ -20,7 +20,7 @@ It's a bit tedious to define the whole set of aliases we have, but it's how it i
 
 ## Custom commands
 
-Many users have submitted their requests for custom commands to be defined on the iNaturalist Discord. These are defined per guild, so if you want them on your guild (whether you self-host, or have invited SyntheticBee's Discord bot), you'll need to define them yourself.
+Many users have submitted their requests for custom commands to be defined on the iNaturalist Discord. Most of these are shortcuts to searches against other websites, usually to find more info about a taxon. These are defined per guild, so if you want them on your guild (whether you self-host, or have invited SyntheticBee's Discord bot), you'll need to define them yourself.
 
 You need the core `customcom` cog to define and use these. Those who have invited SyntheticBee's Dronefly already have this cog loaded. See the Red DiscordBot documentation for help.
 
