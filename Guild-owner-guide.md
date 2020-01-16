@@ -2,7 +2,7 @@ Here are some tips for Guild owners not covered in the help:
 
 ## Global aliases
 
-Global aliases provide `inat` and `ebird` subcommands as commands (e.g. `,taxon`, or `,t` instead of spelling out `,inat taxon`). If you are self-hosting Dronefly bot you will have to add them yourself. On the other hand, if you have invited SyntheticBee's Dronefly bot to your guild, this is already done for you and you can skip the rest of this section.
+Global aliases provide `inat` and `ebird` subcommands as commands (e.g. `,taxon`, or `,t` instead of spelling out `,inat taxon`). If you are self-hosting Dronefly bot you will have to add them yourself. On the other hand, if you have invited SyntheticBee's Dronefly bot to your guild, this is already done for you and you can skip or skim the rest of this section.
 
 You need the core `alias` cog to be loaded to use aliases. See the Red DiscordBot documentation for help.
 
