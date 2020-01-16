@@ -20,7 +20,7 @@ It's a bit tedious to define the whole set of aliases we have, but it's how it i
 
 ## Custom commands
 
-Many users have submitted their requests for custom commands to be added for the iNaturalist Discord guild. Most of these are shortcuts to various web searches, usually to find more about a taxon (e.g. xeno-canto for birdsongs, shown in the example that follows). These definitions only exist on the guild where they are added, so if you want them on your guild, you'll need to define them yourself.
+Many users have submitted their requests for custom commands to be added for the iNaturalist Discord guild. A custom command is something a guild owner can add themselves, i.e. it doesn't require any programming to add. Most of these are shortcuts to various web searches, usually to find more about a taxon (e.g. xeno-canto for birdsongs, shown in the example that follows). These definitions only exist on the guild where they are added, so if you want them on your guild, you'll need to define them yourself.
 
 You need the core `customcom` cog to define and use these. Those who have invited SyntheticBee's Dronefly already have this cog loaded. See the Red DiscordBot documentation for help.
 
