@@ -37,4 +37,4 @@ Then define the same custom command on your guild, e.g.
 
 `,cc add xc https://www.xeno-canto.org/explore?query={0:query}`
 
-Repeat that for each command that you want from `,cc list`.
+Repeat that for each command that you want to define on your own guild.
