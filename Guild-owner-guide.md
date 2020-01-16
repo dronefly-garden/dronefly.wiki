@@ -12,8 +12,8 @@ For a complete list of global aliases defined on iNaturalist Discord, join the g
 
 Then define them as per:
 
-`,alias global add taxon inat taxon`
-`,alias global add t inat taxon`
+`,alias global add taxon inat taxon` \
+`,alias global add t inat taxon` \
 `,alias global add sp inat taxon species`
 
 It's a bit tedious to define the whole set of aliases we have, but it's how it is handled for now.
@@ -26,10 +26,10 @@ You need the core `customcom` cog to define and use these. See the Red DiscordBo
 
 For a complete list of custom commmands defined on the iNaturalist Discord, join the guild and go to channel #bot-stuff, then use `,cc list`. Use `,cc show` to show the response for each custom command, e.g. `,cc show xc` should show:
 
-> Command: xc
-> Author: SyntheticBee#4951 (443127883846647808)
-> Created: 16/01/2020 13:47:28
-> Type: Normal
+> Command: xc \
+> Author: SyntheticBee#4951 (443127883846647808) \
+> Created: 16/01/2020 13:47:28 \
+> Type: Normal \
 > Responses:
 > - https://www.xeno-canto.org/explore?query={0:query}
 
