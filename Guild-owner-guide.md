@@ -16,7 +16,7 @@ Then define them as per:
 `,alias global add t inat taxon` \
 `,alias global add sp inat taxon species`
 
-It's a bit tedious to define the whole set of aliases we have, but it's how it is handled for now.
+Repeat that for each listed global alias that you want to define for your own bot instance. It's a bit tedious to define the whole set of aliases we have, but it's how it is handled for now.
 
 ## Custom commands
 
@@ -37,4 +37,4 @@ Then define the same custom command on your guild, e.g.
 
 `,cc add xc https://www.xeno-canto.org/explore?query={0:query}`
 
-Repeat that for each command that you want to define on your own guild.
+Repeat that for each listed custom command that you want to define on your own guild.
