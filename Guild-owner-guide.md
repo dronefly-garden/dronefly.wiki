@@ -22,7 +22,7 @@ It's a bit tedious to define the whole set of aliases we have, but it's how it i
 
 Many users have submitted their requests for custom commands to be defined on the iNaturalist Discord. These are defined per guild, so if you want them on your guild (whether you self-host, or have invited SyntheticBee's Discord bot), you'll need to define them yourself.
 
-You need the core `customcom` cog to define and use these. See the Red DiscordBot documentation for help.
+You need the core `customcom` cog to define and use these. Those who have invited SyntheticBee's Dronefly already have this cog loaded. See the Red DiscordBot documentation for help.
 
 For a complete list of custom commmands defined on the iNaturalist Discord, join the guild and go to channel #bot-stuff, then use `,cc list`. Use `,cc show` to show the response for each custom command, e.g. `,cc show xc` should show:
 
