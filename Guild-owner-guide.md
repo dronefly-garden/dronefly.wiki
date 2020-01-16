@@ -24,10 +24,10 @@ Many users have submitted their requests for custom commands to be added for the
 
 You need the core `customcom` cog to define and use these. Those who have invited SyntheticBee's Dronefly already have this cog loaded. See the Red DiscordBot documentation for help.
 
-For a complete list of custom commmands defined on the iNaturalist Discord, join the guild and go to channel #bot-stuff, then use `,cc list`. Use `,cc show` to show the response for each custom command, e.g. `,cc show xc` should show:
+For a complete list of custom commmands defined on the iNaturalist Discord, join the guild and go to channel #bot-stuff, then use `,cc list`. Use `,cc show` to show the response for each custom command, e.g. `,cc show xc` should show a display like:
 
 > Command: xc \
-> Author: SyntheticBee#4951 (443127883846647808) \
+> Author: SyntheticBee \
 > Created: 16/01/2020 13:47:28 \
 > Type: Normal \
 > Responses:
