@@ -1,0 +1,1 @@
+Stuff here to help guild owners who run Dronefly bot on their guild (either by invite or self-hosted).
