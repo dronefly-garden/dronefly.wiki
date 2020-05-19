@@ -4,4 +4,4 @@ See the [README](https://github.com/synrg/dronefly/blob/master/README.md) for in
 
 If you would like to connect with [iNaturalist](https://inaturalist.org) users and try out the Dronefly bot, you are cordially invited to join the [iNaturalist Discord](https://discord.gg/uskv2yx) server.
 
-If you are a [guild owner](./Guild-owner-guide) and want to invite Dronefly to your guild, or you are a developer who would like to contribute, you can find me (benarmstrong) on the iNaturalist Discord. You may also wish to join the [Dronefly Discord](https://discord.gg/jWUq7Dg) if you are primarily interested in Dronefly support & development. I am SyntheticBee there and elsewhere (such as the Red Discord Bot & Python servers).
+If you are a [guild owner](./Guild-owner-guide) and want to invite Dronefly to your guild, or you are a developer who would like to contribute, you can find me (benarmstrong) on the iNaturalist Discord. You may also wish to join the [Dronefly Discord](https://discord.gg/jWUq7Dg) if you are primarily interested in Dronefly support & development. I am SyntheticBee there and elsewhere, such as the Red Discord Bot & Python servers.
