@@ -2,7 +2,7 @@ Here are some tips for Server owners not covered in the help:
 
 ## Server-wide iNat settings
 
-There are some server-wide settings that are turned off by default which you may wish to review & enabled for your server.
+There are some server-wide settings that are turned off by default which you may wish to review & enable for your server.
 
 Check `,inat show` [setting] to check each setting.
 
