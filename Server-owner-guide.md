@@ -32,11 +32,11 @@ You need the `tags` cog from `phen-cogs` repository at https://github.com/phenom
 
 For a complete list of custom commands defined on the iNaturalist Discord, join the server and go to channel #bot-commands, then use `,cc list`. Use `,cc raw` to show the definition for each custom command, e.g. `,cc raw xc` should show a display like:
 
-> https://www.xeno-canto.org/explore?query={args(1)}
+> `https://www.xeno-canto.org/explore?query={args(1)}`
 
 Then define the same custom command on your server, e.g.
 
-`,cc add xc https://www.xeno-canto.org/explore?query={args(1)}
+`,cc add xc https://www.xeno-canto.org/explore?query={args(1)}`
 
 Repeat that for each listed custom command that you want to define on your own server.
 
