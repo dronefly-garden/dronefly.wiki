@@ -22,7 +22,7 @@ Before adding your own copies of custom commands to your server (next section be
 
 Please note that if you previously added custom commands on your own server, and we have subsequently made them available as custom commands, your old definition will still be in place and will be used instead of the global one. If we make improvements to the global version, you will not automatically benefit from those improvements.
 
-To remove your own server-defined custom command, use `,cc remove`. For example, if you ever defined your own birdcast command, that has been updated to fix a bug when we transitioned from `customcom` to `tags`, and made global. Remove the old definition with `,cc remove birdcast` and the global version will be used instead.
+To remove your own server-defined custom command, use `,cc remove`. For example, if you ever defined your own birdcast command, that broke when we switched from `customcom` to `tags`, so we fixed it in the new global version. Remove the old definition with `,cc remove birdcast` and the global version will be used instead.
 
 ## Custom commands
 
