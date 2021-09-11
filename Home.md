@@ -1,6 +1,6 @@
 Welcome to the Dronefly wiki!
 
-See the [README](https://github.com/synrg/dronefly/blob/master/README.md) for installation & overview, and the `help` command for detailed help for `iNat` and `eBird` once you have the cogs loaded.
+See the [README](https://github.com/dronefly-garden/dronefly/blob/master/README.md) for installation & overview, and the `help` command for detailed help for `iNat` and `eBird` once you have the cogs loaded.
 
 If you would like to connect with [iNaturalist](https://inaturalist.org) users and try out the Dronefly bot, you are cordially invited to join the [iNaturalist Discord](https://discord.gg/uskv2yx) server.
 
