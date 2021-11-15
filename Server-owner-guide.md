@@ -1,5 +1,9 @@
 Here are some tips for Server owners not covered in the help:
 
+## Permissions
+
+Grant Dronefly **Manage Messages** permissions to allow it to remove reactions when using the menu buttons and remove user responses to prompts by the bot, e.g. when using the :houses: or 👥 buttons to add a place or user by name.
+
 ## Server-wide iNat settings
 
 There are some server-wide settings that are turned off by default which you may wish to review & enable for your server.
