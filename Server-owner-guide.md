@@ -44,4 +44,11 @@ Then define the same custom command on your server, e.g.
 
 Repeat that for each listed custom command that you want to define on your own server.
 
+## Server prefix
 
+SeedWasp, our beta bot, has this default prefix: `w,`
+Dronefly, our main bot, has this default prefix: `,`
+
+To change SeedWasp's server prefix to `,` like Dronefly, just use this command:
+
+`w,set serverprefix ,`
