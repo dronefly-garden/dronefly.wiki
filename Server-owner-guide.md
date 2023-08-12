@@ -1,5 +1,14 @@
 Here are some tips for Server owners not covered in the help:
 
+## Server prefix
+
+SeedWasp, our beta bot, has this default prefix: `w,`
+Dronefly, our main bot, has this default prefix: `,`
+
+To change SeedWasp's server prefix to `,` like Dronefly, just use this command:
+
+`w,set serverprefix ,`
+
 ## Permissions
 
 Grant Dronefly **Manage Messages** permissions to allow it to remove reactions when using the menu buttons and remove user responses to prompts by the bot, e.g. when using the :houses: or 👥 buttons to add a place or user by name.
@@ -18,7 +27,7 @@ Turn on automatic preview of observation links for the whole server with `,inat 
 
 Turn on lookup of taxa surrounded by dots with `,inat set dot_taxon server on`.
 
-See `,help dot_taxon` for more information about the feature.
+See `,describe dot_taxon` for more information about the feature.
 
 ## Global custom commands
 
@@ -44,11 +53,3 @@ Then define the same custom command on your server, e.g.
 
 Repeat that for each listed custom command that you want to define on your own server.
 
-## Server prefix
-
-SeedWasp, our beta bot, has this default prefix: `w,`
-Dronefly, our main bot, has this default prefix: `,`
-
-To change SeedWasp's server prefix to `,` like Dronefly, just use this command:
-
-`w,set serverprefix ,`
