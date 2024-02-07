@@ -21,9 +21,11 @@ Check `,inat show` [setting] to check each setting.
 
 ## Adding users
 
-User managers can add users.
+User managers can add users to the bot or remove them. Users that are registered can use the `me` or `my` keywords and the commands of the same name to access their own iNat data.
 
-By default, only the bot owner and server owner are user managers. User managers may add new users to the bot via their iNat username, id, or link to their profile. For example, type the following to add the Discord user `@SyntheticBee` to the bot with the user profile https://www.inaturalist.org/people/benarmstrong
+By default, only the bot owner and server owner are user managers. User managers may add new users to the bot via their iNat username, id, or link to their profile with the `,user add` command and remove them with the `,user remove` command.
+
+For example, type the following to add the Discord user `@SyntheticBee` to the bot with the user profile https://www.inaturalist.org/people/benarmstrong
 
 ```
 ,user add @SyntheticBee https://www.inaturalist.org/people/benarmstrong
