@@ -47,7 +47,7 @@ By default, place and project abbreviations can be added or removed by any user 
 
 The `beta_role` is unused by any commands. Setting it currently has no effect.
 
-The remaining roles, `active_role` and `inactive_role`, allow a server owner to filter the `,user list` output if their server deploys such roles to mark a user as either an active or inactive (or not yet approved) member of the community. See `,help user list` for details.
+The remaining roles, `active_role` and `inactive_role`, allow a user manager to filter the `,user list` output if their server deploys such roles to mark a user as either an active or inactive (or not yet approved) member of the community. See `,help user list` for details.
 
 ### Preview observation links
 
