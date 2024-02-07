@@ -19,6 +19,22 @@ There are some server-wide settings that are turned off by default which you may
 
 Check `,inat show` [setting] to check each setting.
 
+## Adding users
+
+User managers can add users.
+
+By default, only the bot owner and server owner are user managers. User managers may add new users to the bot via their iNat username, id, or link to their profile. For example, type the following to add the Discord user `@SyntheticBee` to the bot with the user profile https://www.inaturalist.org/people/benarmstrong
+
+```
+,user add @SyntheticBee https://www.inaturalist.org/people/benarmstrong
+```
+
+To change who can add users, use `,inat set manage_users_role` to show the current setting, or supply the role name as the argument, or say `none` to clear it. For example, to grant this permission to those with the role `@Bot Helper`, type the following:
+
+```
+,inat set manage_users_role "Bot Helper"
+```
+
 ### Preview observation links
 
 Turn on automatic preview of observation links for the whole server with `,inat set autoobs server on`.
