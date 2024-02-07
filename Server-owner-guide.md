@@ -31,7 +31,7 @@ For example, type the following to add the Discord user `@SyntheticBee` to the b
 ,user add @SyntheticBee https://www.inaturalist.org/people/benarmstrong
 ```
 
-To change who can add users, use `,inat set manage_users_role` to show the current setting, or supply the role name as the argument, or say `none` to clear it. For example, to grant this permission to those with the role `@Bot Helper`, type the following:
+To change who can add users, use `,inat set manage_users_role` to show the current setting, or supply the role name as the argument, or say `none` to clear it. For example, to grant this permission to server members with the role `@Bot Helper`, type the following:
 
 ```
 ,inat set manage_users_role "Bot Helper"
