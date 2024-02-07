@@ -43,7 +43,7 @@ To change who can add users, use `,inat set manage_users_role` to show the curre
 
 See `,inat set` help for additional roles that can be set in the configuration for the server.
 
-By default, place and project abbreviations can be added (or removed) by any user that has been added to the bot via `,place add` (`,place remove`) and `,project add` (`,place remove`). Use `,inat set manage_places_role` and `,inat set manage_projects_role` to view/change those default settings.
+By default, place and project abbreviations can be added or removed by any user that has been added to the bot via `,place add`, `,place remove`, `,project add`, and `,place remove` commands. Use `,inat set manage_places_role` and `,inat set manage_projects_role` to view/change those default settings.
 
 The `beta_role` is unused by any commands. Setting it currently has no effect.
 
