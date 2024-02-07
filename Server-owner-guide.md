@@ -39,6 +39,8 @@ To change who can add users, use `,inat set manage_users_role` to show the curre
 ,inat set manage_users_role "Bot Helper"
 ```
 
+## Other role settings
+
 See `,inat set` help for additional roles that can be set to change who can make changes to the bot configuration for the server. By default, place and project abbreviations can be added or removed by any user that has been added to the bot. Use `,inat set manage_places_role` and `,inat set manage_projects_role` to view/change those default settings.
 
 The `beta_role` is unused by any commands. Setting it currently has no effect.
