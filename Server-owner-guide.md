@@ -4,7 +4,7 @@ Here are some tips for Server owners not covered in the help:
 
 ## Quick start
 
-- At your option, you may want to grant the bot Manage Messages. See [Permissions](#permissions)
+- You may wish to grant the bot Manage Messages, though it is not strictly necessary. See [Permissions](#permissions)
 - If you're using SeedWasp, set the [Server prefix](#server-prefix) to `,` with<br>
 `w,set serverprefix ,`
 - If your server has staff and you want them to have broad bot command permissions, set the admin role with<br> 
