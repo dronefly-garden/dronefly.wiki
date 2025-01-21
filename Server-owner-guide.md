@@ -3,7 +3,8 @@ Here are some tips for Server owners not covered in the help:
 # Core Setup (inatcog)
 
 - If you're using SeedWasp, set the [Server prefix](#server-prefix) to `,`
-- If your server has staff and you want them to have broad bot command permissions, set the admin role with \\ `,set roles addadminrole`
+- If your server has staff and you want them to have broad bot command permissions, set the admin role with<br> 
+`,set roles addadminrole`
 - If you want to fine-tune permissions, see [Adding users](#adding-users) and [Other role settings](#other-role-settings)
 - The popular `autoobs` and `dot_taxon` features are not enabled by default. See [Preview observation links](#preview-observation-links) and [Lookup taxa surrounded by dots](#lookup-taxa-surrounded-by-dots) respectively.
 
@@ -56,11 +57,11 @@ The `beta_role` is unused by any commands. Setting it currently has no effect.
 
 The remaining roles, `active_role` and `inactive_role`, allow a user manager to filter the `,user list` output if their server deploys such roles to mark a user as either an active or inactive (or not yet approved) member of the community. See `,help user list` for details.
 
-### Preview observation links
+## Preview observation links
 
 Turn on automatic preview of observation links for the whole server with `,inat set autoobs server on`.
 
-### Lookup taxa surrounded by dots
+## Lookup taxa surrounded by dots
 
 Turn on lookup of taxa surrounded by dots with `,inat set dot_taxon server on`.
 
