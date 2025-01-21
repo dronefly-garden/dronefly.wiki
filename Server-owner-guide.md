@@ -10,7 +10,7 @@ Here are some tips for Server owners not covered in the help:
   - See [Permissions](#permissions)
 - If your server has staff and you want them to have broad bot command permissions, set the admin role with<br> 
 `,set roles addadminrole`
-  - And/or if you want to fine-tune permissions, see [Adding users](#adding-users) and [Other role settings](#other-role-settings)
+  - See also [Adding users](#adding-users) and [Other role settings](#other-role-settings) to fine-tune command permissions.
 - The popular `autoobs` and `dot_taxon` can be enabled if you wish.
   - See [Preview observation links](#preview-observation-links) and [Lookup taxa surrounded by dots](#lookup-taxa-surrounded-by-dots) respectively.
 
