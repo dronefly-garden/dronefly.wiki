@@ -8,7 +8,7 @@ Here are some tips for Server owners not covered in the help:
 `w,set serverprefix ,`
 - You may wish to grant the bot **Manage Messages**, though it is not strictly necessary.
   - See [Permissions](#permissions) for further details.
-- If your server has staff and you want them to have broad bot command permissions, set the admin role with<br> 
+- If you want to grant your server staff broad command permissions, set the admin role with<br> 
 `,set roles addadminrole`
   - See also [Adding users](#adding-users) and [Other role settings](#other-role-settings) to fine-tune command permissions.
 - The popular `autoobs` and `dot_taxon` can be enabled if you wish.
