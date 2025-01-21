@@ -61,7 +61,9 @@ Turn on lookup of taxa surrounded by dots with `,inat set dot_taxon server on`.
 
 See `,describe dot_taxon` for more information about the feature.
 
-# Addons setup (tags, etc.)
+# Other modules setup (tags, etc.)
+
+Each bot provides a number of modules (cogs) that provide additional functionality besides the iNaturalist support provided by the bot's core command set (the `inatcog` cog). Notably, the `tags` cog provides custom commands. Most servers simply use the global custom commands that our bots provide, so the following sections are primarily of interest to servers that have, or wish to have their own server-specific custom commands.
 
 ## Global custom commands
 
