@@ -1,5 +1,7 @@
 Here are some tips for Server owners not covered in the help:
 
+# Core Setup (inatcog)
+
 ## Server prefix
 
 SeedWasp, our beta bot, has this default prefix: `w,`
@@ -58,6 +60,8 @@ Turn on automatic preview of observation links for the whole server with `,inat 
 Turn on lookup of taxa surrounded by dots with `,inat set dot_taxon server on`.
 
 See `,describe dot_taxon` for more information about the feature.
+
+# Addons setup (tags, etc.)
 
 ## Global custom commands
 
