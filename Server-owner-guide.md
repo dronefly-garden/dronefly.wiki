@@ -11,7 +11,7 @@ Here are some tips for Server owners not covered in the help:
 - If you want to grant your server staff broad command permissions, set the admin role with<br> 
 `,set roles addadminrole`
   - See also [Adding users](#adding-users) and [Other role settings](#other-role-settings) to fine-tune command permissions.
-- The popular `autoobs` and `dot_taxon` can be enabled if you wish.
+- The popular `autoobs` and `dot_taxon` features can be enabled if you wish.
   - See [Preview observation links](#preview-observation-links) and [Lookup taxa surrounded by dots](#lookup-taxa-surrounded-by-dots) respectively.
 
 ## Server prefix
