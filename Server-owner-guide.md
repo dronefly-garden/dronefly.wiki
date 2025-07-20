@@ -28,7 +28,7 @@ To change SeedWasp's server prefix to `,` like Dronefly, just use this command:
 
 Grant Dronefly **Manage Messages** permissions to allow it to remove reactions when using the menu buttons and remove user responses to prompts by the bot, e.g. when using the :houses: or 👥 buttons to add a place or user by name.
 
-Note: Because Dronefly doesn't start out with any special permissions, any restrictions you may have applied to `@everyone` apply to the bot as well. For example, if you revoke **View Channel** from `@everyone` on a channel, Dronefly won't show in the users list, and if you revoke **Send Messages** it won't be able to respond to commands. If you have trouble with the bot responding, check these permissions and adjust them for the bot as needed.
+Note: Because Dronefly doesn't start out with any special permissions, any restrictions you may have applied to `@everyone` apply to the bot as well. For example, if you revoke **View Channel** from `@everyone` on a channel, Dronefly won't show in the users list, and if you revoke **Send Messages** it won't be able to respond to commands. Other permissions needed by various commands are **Read Channel History**, **Embed Links**, and **Attach Files**. If you have trouble with the bot responding, check these permissions and adjust them for the bot as needed.
 
 ## Server-wide iNat settings
 
