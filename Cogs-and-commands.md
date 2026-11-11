@@ -151,6 +151,8 @@ Show the user if present in the User config store.
 
 Provides commands to access the eBird platform. *Note: you must apply for an eBird API key to use this cog.*
 
+**As of Nov 11, 2026, all outstanding `ebirdcog` issues have been closed. This cog has been unmaintained for years and there are no plans to revive it. The current feature set is provided as-is and will receive fixes on a "best effort" basis, but otherwise no new features are planned for this cog.**
+
 #### Commands:
 
 The following commands are supported (where `[p]` is the bot prefix).
